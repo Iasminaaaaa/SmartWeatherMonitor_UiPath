@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Zilnic",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "YBjWX-Yoh0GjlmzkBLZ2ZQ",
+  "Reference": "_oa3BbhTEUaNV9JeGTXRcA/YBjWX-Yoh0GjlmzkBLZ2ZQ",
+  "ParentRef": "_oa3BbhTEUaNV9JeGTXRcA/ttxNWpLI4EO9fDHv0qy_VA",
+  "Created": "2025-11-23T19:57:40.2438331Z",
+  "Updated": "2025-11-23T19:57:40.2438331Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

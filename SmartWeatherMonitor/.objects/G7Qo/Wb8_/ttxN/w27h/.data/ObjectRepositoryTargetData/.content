@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u-_3p8Vn_0y3vG9IZDnWrw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accuweather.com" CVScreenId="908c2316-d63d-4a48-8e0d-f160f6bdf11e" CvElementArea="336, 462, 568, 77" CvType="InputBox" DesignTimeRectangle="417, 486, 424, 31" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="32dbe1b5-7de3-42f6-aac8-add73cee9532" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Prognoze meteo zilnice locale, naţionale şi mondiale | AccuWeather' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="29df11d2b30307b63b2141437da30032.png" xmlns="">0TNffSpw5b0WPrRRN7v5yDw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

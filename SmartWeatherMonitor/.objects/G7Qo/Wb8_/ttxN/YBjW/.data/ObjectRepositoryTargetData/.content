@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wBVYTJLHzES9zJKba69Kjw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accuweather.com/ro/ro/brasov/287345/daily-weather-forecast/287345" CVScreenId="cbd976ef-5367-4dc5-8cbf-5fa0df7e354c" CvTextArea="721, 307, 70, 24" CvTextArgument="ZILNIC" CvType="Text" DesignTimeRectangle="723, 286, 70, 72" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Zilnic' tag='H2' /&gt;" Guid="8eccdd7a-f98a-4d0c-921e-0004fb56d492" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Vremea zilnică Brașov, Brașov, România | AccuWeather' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cbd976ef-5367-4dc5-8cbf-5fa0df7e354c" CvTextArea="595, 307, 74, 24" CvTextArgument="PE ORE" CvType="Text" DesignTimeRectangle="596, 286, 76, 72" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Pe ore' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='PE ORE' /&gt;" Guid="37f9d7d8-645a-42d7-8f8b-ea452df788a8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="849bcbf950cc7e3e332e619659040005.png" xmlns="">0Am_fEteVwkya8NExxB-S5Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

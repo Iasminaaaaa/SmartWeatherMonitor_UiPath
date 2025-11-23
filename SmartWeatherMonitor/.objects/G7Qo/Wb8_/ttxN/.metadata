@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Prognoze meteo zilnice locale, naţiona",
+  "Type": "Screen",
+  "Id": "ttxNWpLI4EO9fDHv0qy_VA",
+  "Reference": "_oa3BbhTEUaNV9JeGTXRcA/ttxNWpLI4EO9fDHv0qy_VA",
+  "ParentRef": "_oa3BbhTEUaNV9JeGTXRcA/Wb8_z2fuQES-jiSbJ7MLHg",
+  "Created": "2025-11-23T16:48:20.2532798Z",
+  "Updated": "2025-11-23T16:48:20.2532798Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

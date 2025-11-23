@@ -1,0 +1,13 @@
+﻿{
+  "Name": "23 noiembrie - 6 ianuar…",
+  "Type": "Element",
+  "Id": "i0h77iU910e7wphdGEGLKQ",
+  "Reference": "_oa3BbhTEUaNV9JeGTXRcA/i0h77iU910e7wphdGEGLKQ",
+  "ParentRef": "_oa3BbhTEUaNV9JeGTXRcA/ttxNWpLI4EO9fDHv0qy_VA",
+  "Created": "2025-11-23T20:35:10.8437386Z",
+  "Updated": "2025-11-23T20:35:10.8437386Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

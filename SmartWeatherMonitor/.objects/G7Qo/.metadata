@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Prognoze meteo zilnice locale, naţionale şi mondiale  AccuWeather",
+  "Type": "App",
+  "Id": "G7QodbiXP0KPupzQreFQfA",
+  "Reference": "_oa3BbhTEUaNV9JeGTXRcA/G7QodbiXP0KPupzQreFQfA",
+  "Created": "2025-11-23T16:48:19.6023327Z",
+  "Updated": "2025-11-23T16:48:19.6023327Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

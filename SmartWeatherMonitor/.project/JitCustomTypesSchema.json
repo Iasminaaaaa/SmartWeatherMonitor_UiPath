@@ -1,0 +1,43 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|rEPNQKdvcTO7f9Zney5LoZYk5yKkc3dIy9WdJ4OpXH8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Temp. zi/noapte",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Indice UV",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Vant",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Precipitatii",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Stare meteo",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_2|DataTable|7owEqeeXFBtS4yKNtBoBWI0fek6lGX238hwuX4MU",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}
